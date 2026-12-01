@@ -28,3 +28,6 @@ print(f"\n{player_name}, you wake up in a dark castle.")
 print("You hear footsteps approaching...")
 print("Your adventure is about to begin!")
 
+
+
+print("Hello")
