@@ -9,7 +9,6 @@ player_name = input("What is your name? ")
 character_class = input("What type of adventurer are you? ")
 age = int(input("How old is your character? "))
 
-inventory = ["Iron Key"]
 
 # Set starting values
 health = 100
@@ -60,6 +59,7 @@ else:
 # ESCAPE THE CASTLE - SCENE 2: THE CORRIDOR
 # ==========================================
 
+inventory = ["Iron Key"]
 
 # Introduce the scene
 print("\nYou enter a long, dark corridor.")
