@@ -9,13 +9,11 @@ player_name = input("What is your name? ")
 character_class = input("What type of adventurer are you? ")
 age = int(input("How old is your character? "))
 
-
 # Set starting values
 health = 100
 gold = 20
 has_key = False
 inventory = []
-
 
 # Display the character profile
 print("\n=== YOUR CHARACTER ===")
