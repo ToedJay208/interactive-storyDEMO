@@ -14,6 +14,8 @@ age = int(input("How old is your character? "))
 health = 100
 gold = 20
 has_key = False
+inventory = []
+
 
 # Display the character profile
 print("\n=== YOUR CHARACTER ===")
@@ -35,31 +37,37 @@ print("Your adventure is about to begin!")
 # ==========================================
 
 # Introduce the scene to the player
+def cell():
+    print("\nYou wake up in a dark castle cell.")
+    print("You can see a door, a window and an old bed.")
+    has_key = False
+    
+    while has_key == False:
+        choice = input("\nInvestigate the door, window or bed?").lower()
 
-print("\nYou wake up in a dark castle cell.")
-print("You can see a door, a window and an old bed.")
+        if choice == "door":
+            print("You walk towards the door.")
+            print("You try the handle, but it is locked.")
 
-choice = input("\nInvestigate the door, window or bed?").lower()
+        elif  choice == "window":
+            print("You look through the window.")
+            print("It is too small to escape through")
 
-if choice == "door":
-    print("You walk towards the door.")
-    print("You try the handle, but it is locked.")
+        elif choice == "bed":
+            print("You look underneath the bed.")
+            print("You find a small Iron Key")
+            inventory.append("Iron Key")
+            has_key = True
+        else:
+            print("You decide not to investigate anything")
 
-elif  choice == "window":
-    print("You look through the window.")
-    print("It is too small to escape through")
-
-elif choice == "bed":
-    print("You look underneath the bed.")
-    print("You find a small Iron Key")
-else:
-    print("You decide not to investigate anything")
+cell()
 
 # ==========================================
 # ESCAPE THE CASTLE - SCENE 2: THE CORRIDOR
 # ==========================================
 
-inventory = ["Iron Key"]
+
 
 # Introduce the scene
 print("\nYou enter a long, dark corridor.")
@@ -82,3 +90,7 @@ if "Rusty Dagger" in inventory:
     print("You have a weapon to defend yourself")
 else:
     print("You don't have a weapon yet")
+
+
+
+  
